@@ -10,7 +10,7 @@
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 const isGitHubPagesBuild = process.env.GITHUB_ACTIONS === "true";
-const base = isGitHubPagesBuild ? "/HappyBirthday/" : "/";
+const base = isGitHubPagesBuild ? "/Birthday/" : "/";
 
 export default defineConfig({
   vite: { base },
