@@ -3,29 +3,20 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Delete, Heart, X, RotateCcw } from "lucide-react";
 import pandaSleep from "@/assets/panda-sleep.png";
 import pandaHappy from "@/assets/panda-happy.png";
-import m1 from "@/assets/memory-1.jpg";
-import m2 from "@/assets/memory-2.jpg";
-import m3 from "@/assets/memory-3.jpg";
-import m4 from "@/assets/memory-4.jpg";
-import m5 from "@/assets/memory-5.jpg";
-import m6 from "@/assets/memory-6.jpg";
-import m7 from "@/assets/memory-7.jpg";
-import m8 from "@/assets/memory-8.jpg";
-import m9 from "@/assets/memory-9.jpeg";
-import m10 from "@/assets/memory-10.jpg";
-import m11 from "@/assets/memory-11.jpg";
-import m12 from "@/assets/memory-12.jpg";
-import m13 from "@/assets/memory-13.jpg";
-import m14 from "@/assets/memory-14.jpg";
-import m15 from "@/assets/memory-15.jpg";
+import m1 from "@/assets/1.jpeg";
+import m2 from "@/assets/2.jpeg";
+import m3 from "@/assets/3.jpeg";
+import m4 from "@/assets/4.jpeg";
+import m5 from "@/assets/5.jpeg";
+
 
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Happy Birthday My Love" },
+      { title: "Happy Birthday mama" },
       { name: "description", content: "A little birthday surprise, made with love." },
-      { property: "og:title", content: "Happy Birthday My Love" },
+      { property: "og:title", content: "Happy Birthday mama" },
       { property: "og:description", content: "A little birthday surprise, made with love." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -35,15 +26,19 @@ export const Route = createFileRoute("/")({
 });
 
 /* ---------- Personal settings ---------- */
-const PASSCODE = "2011";
-const BIRTH_DATE = new Date(2004, 10, 20); // year, month (0 = Jan), day
-const PROFILE = m1;
-const MEMORIES = [m1, m2, m3, m4, m5, m6, m7, m8, m9, m10, m11, m12, m13, m14, m15];
-const MESSAGE = `Happy Birthday, Coco 💖
+const PASSCODE = "0101";
+const BIRTH_DATE = new Date(1981, 1, 1); // year, month (0 = Jan), day
+const PROFILE = m3;
+const MEMORIES = [m1, m2, m3, m4, m5];
+const MESSAGE = `Happy Birthday, Mama 💖 & Happy new Year 2027 🎉..
 
-You are the most beautiful part of my life, and I'm so lucky to have you. Your smile makes my days better, and your presence makes everything feel special. I hope your birthday is filled with happiness, love, and endless smiles. 🥰
+You are the most beautiful part of my life, and I'm so lucky to have you as my mom. Your smile makes my days better, and your presence makes everything feel special. I hope your birthday is filled with happiness, love, and endless smiles. 🥰
 
-Always remember how much you mean to me. Today and every day, I choose you. 💕
+thank you for everthing you did to me, for every sarcrifice you made, for every hug and kiss you gave me, for every word of encouragement and support you offered. You are my rock, my safe haven, and my best friend. I love you more than words can express. 💝
+
+Always remember how much you mean to me. Today and every day, I'll alwayschoose you. 💕
+
+In the world of of 8 billion people, turn out you are the prfect mom for me, i love mom💕.
 
 Forever yours ❤️`;
 
